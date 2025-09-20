@@ -1,0 +1,32 @@
+/* You can add global styles to this file, and also import other style files */
+:root{
+    --main-color:#2C3E50;
+    --secondary-color:#1ABC9C;
+
+}
+.bg-primary-custom{
+    background-color: var(--main-color);
+}
+.background-section{
+    background-color: var(--secondary-color);
+}
+.label-text{
+    color: var(--secondary-color);
+}
+.height-section-80{
+    height: 80vh;
+}
+.btn-primary-custom{
+    background-color: var(--secondary-color);
+    margin-top: 4px;
+    color: #dee2e6;
+    border: solid;
+    border-radius: 6px;
+    -webkit-border-radius: 6px;
+    -moz-border-radius: 6px;
+    -ms-border-radius: 6px;
+    -o-border-radius: 6px;
+}
+.pt-100{
+    padding-top: 100px;
+}

@@ -1,0 +1,5 @@
+.active{
+    background-color: var(--secondary-color);
+    width: fit-content;
+
+}

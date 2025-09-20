@@ -1,0 +1,14 @@
+footer ul li{
+    width: 35px;
+    height: 35px;
+    border: white solid 1px;
+    margin-inline:5px;
+    border-radius: 50%;
+    -webkit-border-radius: 50%;
+    -moz-border-radius: 50%;
+    -ms-border-radius: 50%;
+    -o-border-radius: 50%;
+}
+.footer-copy{
+    background-color: #162028 !important;
+}
